@@ -10,7 +10,7 @@ Large vision-language models (VLMs) have shown promising capabilities in scene u
 
 ## Pipeline
 <div align="center">
-  <img src="assets/main.png"/>
+  <img src="assets/main.jpg"/>
 </div><br/>
 
 ## News
